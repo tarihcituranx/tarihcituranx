@@ -1,19 +1,6 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=tarihcituranx&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Historian+%7C+Developer+%7C+Open+Source+Advocate&descSize=17&descAlignY=58&descColor=f0f0ff"/>
-  <br/>
-  <img src="https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%B7-Made%20in%20T%C3%BCrkiye-red?style=flat-square&logo=github&logoColor=white" alt="Made in Türkiye 🇹🇷" />
-  <br/>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=764BA2&center=true&vCenter=true&width=600&lines=Historian+%26+Researcher+%F0%9F%93%9C;Software+Developer+%F0%9F%92%BB;Advocate+for+Free+Software+%F0%9F%A4%9D;Proudly+from+Beautiful+T%C3%BCrkiye+%F0%9F%87%B9%F0%9F%87%B7;Transit+%26+Network+Tech+%F0%9F%9A%8C" alt="Typing SVG"/>
-  </a>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=tarihcituranx&color=764ba2&style=flat-square&label=Profile+Views"/>
-  &nbsp;
-  <a href="https://github.com/tarihcituranx?tab=followers">
-    <img src="https://img.shields.io/github/followers/tarihcituranx?label=Followers&style=social"/>
-  </a>
-</div>
-<br/>
+<h1 align="center">Turan Kaya</h1>
+<p align="center">Tarih araştırmaları ve açık kaynak projeleri</p>
+<p align="center">Türkiye Cumhuriyeti tarihi üzerine çalışıyorum. Yazılım geliştiriyor, kullandığım açık kaynak araçlara Türkçe çeviriyle katkıda bulunuyorum.</p>
 
 <div align="center">
   <a href="https://x.com/turanka1919" target="_blank">
@@ -25,6 +12,19 @@
   </a>
 </div>
 <br/>
+
+## Öne çıkan proje
+
+<table>
+  <tr>
+    <td width="92" align="center"><img src="https://raw.githubusercontent.com/tarihcituranx/TuranAi/main/assets/evren-128.png" alt="Evren Code logosu" width="64"></td>
+    <td>
+      <strong>Evren Code</strong><br>
+      Yerel model ve oturum yöneticisi. Model seçimi, kota takibi, sistem tepsisi ve şifreli sohbet yedeği sunan bağımsız bir masaüstü projesi.<br>
+      <a href="https://github.com/tarihcituranx/TuranAi">Kaynak kodu</a> · <a href="https://github.com/tarihcituranx/TuranAi/releases">Yayımlar</a>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <details>
